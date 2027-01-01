@@ -19,6 +19,7 @@ jobs:
           if [ ! -f mod.json ]; then
             unzip -q -o Auto_Decorator_mod*.zip
             cp -r AutoDecorator/. .
+            sed -i 's/Your Name/BridylGD/' mod.json
           fi
       - name: Engine tests
         if: matrix.target == 'Android64'
